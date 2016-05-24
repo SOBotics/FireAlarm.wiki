@@ -16,6 +16,6 @@ These are Fire Alarm's commands:
 
  - `commands`/`command`: Links to this page.
 
- - `tp`/`t`/`TP`/`t`: Respond to any report of the bot saying that the question reported needs to be closed.
+ - `tp`/`t`/`TP`/`T`: Respond to any report of the bot saying that the question reported needs to be closed.
 
  - `fp`/`f`/`FP`/`F`: Respond to any report of the bot saying that the question reported does not need to be closed.
