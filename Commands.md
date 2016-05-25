@@ -2,13 +2,11 @@ These are Fire Alarm's commands:
 
  - `running commands`: This prints the list of all the running commands.
 
- - `pingable users`: This prints the list of all the pingable users.
+ - `stop`: Saves the bot's data and stops the bot.
 
- - `stop`: Saves all the filters, and stops the bot.
+ - `kill`: Immediately stops the bot without saving anything.
 
- - `kill`: Force Stops the bot without saving the filters or any other information.
-
- - `reboot`: Reboots the bot.
+ - `reboot`: Saves data and reboots the bot.
 
  - `help`: Gives a short description of the bot.
 
