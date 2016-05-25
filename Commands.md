@@ -17,3 +17,7 @@ These are Fire Alarm's commands:
  - `tp`/`t`/`TP`/`T`: Respond to any report of the bot saying that the question reported needs to be closed.
 
  - `fp`/`f`/`FP`/`F`: Respond to any report of the bot saying that the question reported does not need to be closed.
+
+ - `tpr`/`TPR`: Same as `tp`, just that this replies back to the user confirming that the feedback is recorded.
+
+ - `fpr`/`FPR`: Same as `fp`, just that this replies back to the user confirming that the feedback is recorded.
