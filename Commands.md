@@ -6,6 +6,8 @@ These are Fire Alarm's commands:
 
  - `check post <post id>`: This checks if the post provided is matching the filters. If it is, it is reported.
 
+ - `test post <post id>`: This check if the post provided is matching the filters. The bot replies to the user saying whether the post matches the filters or not. Note that this doesn't report the post even if it matches.
+
  - `stop`: Saves the bot's data and stops the bot.
 
  - `kill`: Immediately stops the bot without saving anything.
