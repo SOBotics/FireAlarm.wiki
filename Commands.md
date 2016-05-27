@@ -2,7 +2,7 @@ These are Fire Alarm's commands:
 
  - `running commands`: This prints the list of all the running commands.
 
- - `stats`/`statistics`: This prints the number of True Positives, False Positives and Unconfirmed reports in the last 100 reports.
+ - `stats <number>`: This prints the number of True Positives, False Positives and Unconfirmed reports in the number of reports specified. Note that you cannot specify to search for more than 100 reports.
 
  - `stop`: Saves the bot's data and stops the bot.
 
