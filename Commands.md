@@ -8,6 +8,8 @@ These are Fire Alarm's commands:
 
  - `test post <post id>`: This check if the post provided is matching the filters. The bot replies to the user saying whether the post matches the filters or not. Note that this doesn't report the post even if it matches.
 
+ - `recent/latest reports <number>`: This prints the number of latest reports specified in details. Note that the max number you can specify is 10.
+
  - `stop`: Saves the bot's data and stops the bot.
 
  - `kill`: Immediately stops the bot without saving anything.
