@@ -10,6 +10,8 @@
 
  - `check post <post id>`: This checks if the post provided is matching the filters. If it is, it is reported. If it doesn't, the bot replies to the user saying that it doesn't match the filters.
 
+ - `post info <post id>`: This checks if a post with the id was reported in the last 100 reports.
+
 
 #Statistical Commands
 
