@@ -1,8 +1,8 @@
 #Post Commands
 
- - `tp`/`t`: Respond to any report of the bot saying that the question reported needs to be closed.
+ - `tp`: Respond to any report of the bot saying that the question reported needs to be closed.
 
- - `fp`/`f`: Respond to any report of the bot saying that the question reported does not need to be closed.
+ - `fp`: Respond to any report of the bot saying that the question reported does not need to be closed.
 
  - `tpr`: Same as `tp`, just that this replies back to the user confirming that the feedback is recorded.
 
@@ -36,6 +36,20 @@
 
  - `commands`/`command`: Links to this page.
 
+
+#Shortcut commands
+
+ - `t`: Shortcut of `tp`.
+
+ - `f`: Shortcut of `fp`.
+
+ - `tr`: Shortcut of `tpr`.
+
+ - `fr`: Shortcut of `fpr`.
+
+ - `cp <post id>`: Shortcut of `check post`.
+
+ - `pinfo <post id>`: Shortcut of `post info`.
 
 ---
 
