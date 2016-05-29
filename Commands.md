@@ -12,6 +12,8 @@
 
  - `post info <post id>`: This checks if a post with the id was reported in the last 100 reports. If it was reported, it gives some information of that report.
 
+ - `test post <post id>`: This is the same as `check post`, just that this doesn't report if the post even matches the filters.
+
 
 #Statistical Commands
 
