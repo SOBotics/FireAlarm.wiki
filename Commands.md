@@ -19,7 +19,7 @@
 
  - `running commands`: This prints the list of all the running commands.
 
- - `stats <number>`: This prints the number of True Positives, False Positives and Unconfirmed reports in the number of reports specified. Note that you cannot specify to search for more than 100 reports.
+ - `stats [number]`: This prints the number of True Positives, False Positives and Unconfirmed reports in the number of reports specified.  If `number` is omitted, it is assumed to be the number of reports that the bot remembers.
 
  - `recent/latest reports <number> <type>`: This prints the number of latest reports specified in details. The type is optional, but is really useful in cases to find some kind of reports. The type you can specify is: `true`/`true positive` or `false`/`false positive` or `unconfirmed`/`unknown`. Then it will only give the reports of the type you specified.
 
