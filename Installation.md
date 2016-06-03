@@ -29,7 +29,7 @@ After you've installed all this, you can compile the bot. So simply run the [mak
 
     gcc chatbot/*.c -lcurl -lwebsockets -lpthread -lm -o firealarm
 
-Note that you shouldn't be any more C files in the folder you've kept the chatbot, other than the files in the repo. If there are, you should take all the chatbot's files to another folder, or replace `*.c` with the names of the files.
+Note that there shouldn't be any more C files in the folder you've kept the chatbot, other than the files in the repo. If there are, you should take all the chatbot's files to another folder, or replace `*.c` with the names of the files.
 
 If it compiles successfully, run the executable (`.out` file).
 
