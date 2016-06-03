@@ -21,6 +21,8 @@ Now to the next step. This program uses libwebsockets, and libCURl, which is nor
 
 This will show you some versions of libCURL you can install. Choose one of them, and continue.
 
+
+
 To install libwebsockets, do:
 
     apt-get install libwebsockets-dev
@@ -31,7 +33,13 @@ After you've installed all this, you can compile the bot. So simply run the [mak
 
 Note that you shouldn't have any more C files in the folder you've kept the chatbot, other than the files in the repo. If there are, you should take all the chatbot's files to another folder, or replace `*.c` with the names of the files.
 
-If it compiles successfully, run the executable (`.out` file).
+If it compiles successfully, run the executable (`firearm`).
 
+#OS X
+
+To build, you need to have Xcode and libwebsockets installed.  You can install Xcode [from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12), and you can install libwebsockets with Homebrew:
+
+    brew install libwebsockets
+
+Then, build using the provided Xcode project, or follow the Linux compile instructions to compile with Clang.
     
-
