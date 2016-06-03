@@ -1,4 +1,4 @@
-This bot is dependent on the OS you're running on, and uses Linux specific libraries. So if you're in any other OS than Linux and Mac, it's unlikely that the bot will run.
+This bot is dependent on the OS you're running on, and uses Linux specific libraries. So if you're on any other OS than Linux and Mac, it's unlikely that the bot will run.
 
 #Linux
 
