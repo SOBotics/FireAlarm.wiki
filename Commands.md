@@ -1,3 +1,5 @@
+This page specifies the commands. At the end, the privileged commands are specified.
+
 #Post Commands
 
  - `tp`: Respond to any report of the bot saying that the question reported needs to be closed.
@@ -22,6 +24,14 @@
  - `stats [number]`: This prints the number of True Positives, False Positives and Unconfirmed reports in the number of reports specified.  If `number` is omitted, it is assumed to be the number of reports that the bot remembers.
 
  - `recent/latest reports <number> <type>`: This prints the number of latest reports specified in details. The type is optional, but is really useful in cases to find some kind of reports. The type you can specify is: `true`/`true positive` or `false`/`false positive` or `unconfirmed`/`unknown`. Then it will only give the reports of the type you specified.
+
+#Privileges Handling Commands
+
+ - `privilege user <user id>`: Adds a user to the privilege list.
+
+ - `unprivilege user <user id>: Removes a user from privilege list.
+
+ - `is privileged <user id>`: Checks if a user is omitted. If the user id is omitted, it automatically takes the writer of the message's user id in place.
 
 #Help and Other commands
 
@@ -51,6 +61,24 @@
  - `cp <post id>`: Shortcut of `check post`.
 
  - `pinfo <post id>`: Shortcut of `post info`.
+
+ - `priv user <user id>`: Shortcut of `privilege user`.
+
+ - `unpriv user <user id>`: Shortcut of `unprivilege user`.
+
+---
+
+#Privileged commands
+
+ - `kill`
+
+ - `stop`
+
+ - `change threshold <number>`
+
+ - `privilege user <user id>`
+
+ - `unprivilege user <user id>`
 
 ---
 
