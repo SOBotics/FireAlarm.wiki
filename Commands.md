@@ -25,13 +25,17 @@ This page specifies the commands. At the end, the privileged commands are specif
 
  - `recent/latest reports <number> <type>`: This prints the number of latest reports specified in details. The type is optional, but is really useful in cases to find some kind of reports. The type you can specify is: `true`/`true positive` or `false`/`false positive` or `unconfirmed`/`unknown`. Then it will only give the reports of the type you specified.
 
+ - `membership <type>`: Prints all the privileged users in the type specified. If the type is omitted, the bot prints the users in all groups.
+
+ - `check threshold`: Prints the current threshold.
+
 #Privileges Handling Commands
 
  - `privilege user <user id>`: Adds a user to the privilege list.
 
  - `unprivilege user <user id>: Removes a user from privilege list.
 
- - `is privileged <user id>`: Checks if a user is omitted. If the user id is omitted, it automatically takes the writer of the message's user id in place.
+ - `is privileged <user id>`: Checks if a user is privileged or not. If the user id is omitted, it automatically takes the writer of the message's user id in place.
 
 #Help and Other commands
 
@@ -46,6 +50,8 @@ This page specifies the commands. At the end, the privileged commands are specif
  - `alive`: Checks if the bot is alive. 
 
  - `commands`/`command`: Links to this page.
+
+ - `change threshold <number>`: Changes the threshold to the specified number.
 
 
 #Shortcut commands
@@ -70,15 +76,29 @@ This page specifies the commands. At the end, the privileged commands are specif
 
 #Privileged commands
 
- - `kill`
+These commands can be run by users in "members" group:
+
+ - `reboot`
+
+ - `tp`
+
+ - `fp`
+
+ - `tpr`
+
+ - `fpr`
+
+These commands can be run by users in "bot owners" group:
 
  - `stop`
 
- - `change threshold <number>`
+ - `kill`
 
- - `privilege user <user id>`
+ - `change threshold`
 
- - `unprivilege user <user id>`
+ - `privilege user`
+
+ - `unprivilege user`
 
 ---
 
@@ -87,3 +107,9 @@ This page specifies the commands. At the end, the privileged commands are specif
  - All the command are **NOT** case sensitive. 
 
  - Whenever you respond to a report using `tp` or `fp`, the feedback gets registered, and the filter auto improves itself using the feedback. So do not play with them.
+
+ - The `change threshold` command only keeps the changed threshold till the bot is stopped or rebooted. If you want to change the threshold permanently, contact one of the bot's developers.
+
+ - Do not use the command `kill` until and unless the bot is doing some harm. In case of any error, just use `stop`.
+
+ - If the websocket gets disconnected, just reboot the bot to reconnect the websocket.
