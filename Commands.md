@@ -37,6 +37,14 @@ This page specifies the commands. At the end, the privileged commands are specif
 
  - `is privileged <user id>`: Checks if a user is privileged or not. If the user id is omitted, it automatically takes the writer of the message's user id in place.
 
+ - `request privileges <group name>`: Requests privileges for bot owner or member;
+
+ - `approve privilege request <request number>`: Approves a request, and makes that user a bot owner or member as per the request.
+
+ - `reject privilege request <request number>`: Rejects a request, and doesn't make the user privileged.
+
+ - `pending privilege requests`: Prints all the pending privilege requests.
+
 #Help and Other commands
 
  - `stop`: Saves the bot's data and stops the bot.
@@ -71,6 +79,14 @@ This page specifies the commands. At the end, the privileged commands are specif
  - `priv user <user id>`: Shortcut of `privilege user`.
 
  - `unpriv user <user id>`: Shortcut of `unprivilege user`.
+
+ - `request priv <group name>`: Shortcut of `request privileges`.
+
+ - `approve priv request <request number>`: Shortcut of `approve privilege request.
+
+ - `reject priv request <request number>`: Shortcut of `reject privilege request.
+
+ - `pending priv requests`: Shortcut of `pending privilege requests.`
 
 ---
 
