@@ -33,7 +33,7 @@ This page specifies the commands. At the end, the privileged commands are specif
 
  - `privilege user <user id>`: Adds a user to the privilege list.
 
- - `unprivilege user <user id>: Removes a user from privilege list.
+ - `unprivilege user <user id>`: Removes a user from privilege list.
 
  - `is privileged <user id>`: Checks if a user is privileged or not. If the user id is omitted, it automatically takes the writer of the message's user id in place.
 
