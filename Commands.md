@@ -116,6 +116,10 @@ These commands can be run by users in "bot owners" group:
 
  - `unprivilege user`
 
+ - `approve privilege request`
+
+ - `reject privilege request`
+
 ---
 
 #Other Notes
