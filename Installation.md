@@ -15,7 +15,7 @@ For installing gcc on OpenSuse, do:
     sudo zypper install gcc
 
 
-Now to the next step. This program uses libwebsockets, and libCURl, which is normally not installed in a linux computer. To install them, do:
+Now to the next step. This program uses libwebsockets, and libCURL, which is normally not installed in a linux computer. To install them, do:
 
     apt-get install libcurl-dev
 
@@ -33,7 +33,7 @@ After you've installed all this, you can compile the bot. So simply run the [mak
 
 Note that you shouldn't have any more C files in the folder you've kept the chatbot, other than the files in the repo. If there are, you should take all the chatbot's files to another folder, or replace `*.c` with the names of the files.
 
-If it compiles successfully, run the executable (`firearm`).
+If it compiles successfully, run the executable (`firealarm`).
 
 #OS X
 
