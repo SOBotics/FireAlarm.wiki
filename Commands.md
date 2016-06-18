@@ -37,6 +37,8 @@ This page specifies the commands. At the end, the privileged commands are specif
 
  - `is privileged <user id>`: Checks if a user is privileged or not. If the user id is omitted, it automatically takes the writer of the message's user id in place.
 
+ - `amiprivileged`: Checks if the writer of that command is a privileged user or not.
+
  - `request privileges <group name>`: Requests privileges for bot owner or member;
 
  - `approve privilege request <request number>`: Approves a request, and makes that user a bot owner or member as per the request.
