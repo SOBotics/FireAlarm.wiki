@@ -47,6 +47,14 @@ This page specifies the commands. At the end, the privileged commands are specif
 
  - `pending privilege requests`: Prints all the pending privilege requests.
 
+#Mode Commands
+
+For exactly getting how the modes work, visit the modes wiki page.
+
+ - `mode <enable/disable> <group> <optional item>`: Enables or disables a specific mode.
+
+ - `check mode`: Prints the current mode.
+
 #Help and Other commands
 
  - `stop`: Saves the bot's data and stops the bot.
