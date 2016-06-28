@@ -130,6 +130,8 @@ These commands can be run by users in "bot owners" group:
 
  - `reject privilege request`
 
+ - `mode`
+
 ---
 
 #Other Notes
