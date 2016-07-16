@@ -55,6 +55,16 @@ For exactly getting how the modes work, visit the modes wiki page.
 
  - `check mode`: Prints the current mode.
 
+#Notification Commands
+
+ - `opt in`: Once opted-in, you will receive pings for reports whenever you are in the room.
+
+ - `opt out`: Undoes an opt-in.
+
+ - `notifyme`: After this, you will get pings for reports all the time, even when you are not in the room.
+
+ - `unnotifyme`: Undoes the command `notifyme`.
+
 #Help and Other commands
 
  - `stop`: Saves the bot's data and stops the bot.
