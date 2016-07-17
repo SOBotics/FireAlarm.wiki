@@ -65,6 +65,12 @@ For exactly getting how the modes work, visit the modes wiki page.
 
  - `unnotifyme`: Undoes the command `notifyme`.
 
+ - `aminotified`: Checks if you are a notified user.
+
+ - `is notified <user id>`: Prints whether the user is notified or not.
+
+ - `notified users`: Prints all the notified users.
+
 #Help and Other commands
 
  - `stop`: Saves the bot's data and stops the bot.
