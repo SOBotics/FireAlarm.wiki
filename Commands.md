@@ -25,8 +25,6 @@ This page specifies the commands. At the end, the privileged commands are specif
 
  - `recent/latest reports <number> <type>`: This prints the number of latest reports specified in details. The type is optional, but is really useful in cases to find some kind of reports. The type you can specify is: `true`/`true positive` or `false`/`false positive` or `unconfirmed`/`unknown`. Then it will only give the reports of the type you specified.
 
- - `membership <type>`: Prints all the privileged users in the type specified. If the type is omitted, the bot prints the users in all groups.
-
  - `check threshold`: Prints the current threshold.
 
 #Privileges Handling Commands
@@ -46,6 +44,8 @@ This page specifies the commands. At the end, the privileged commands are specif
  - `reject privilege request <request number>`: Rejects a request, and doesn't make the user privileged.
 
  - `pending privilege requests`: Prints all the pending privilege requests.
+
+ - `membership <type>`: Prints all the privileged users in the type specified. If the type is omitted, the bot prints the users in all groups.
 
 #Mode Commands
 
@@ -86,6 +86,8 @@ For exactly getting how the modes work, visit the modes wiki page.
  - `commands`/`command`: Links to this page.
 
  - `change threshold <number>`: Changes the threshold to the specified number.
+
+ - `api quota`: Prints the current api quota.
 
 
 #Shortcut commands
