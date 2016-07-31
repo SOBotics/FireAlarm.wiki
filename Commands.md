@@ -57,13 +57,13 @@ For exactly getting how the modes work, visit the modes wiki page.
 
 #Notification Commands
 
- - `opt in`: Once opted-in, you will receive pings for reports whenever you are in the room.
+ - `opt in <tag>`: Once opted-in, you will receive pings for reports whenever you are in the room and if the tag specified is in the report. If the tag is omitted, the bot will ping you for all reports.
 
- - `opt out`: Undoes an opt-in.
+ - `opt out <tag>`: Undoes an opt-in with the specified tag. If no tag is provided, it removes all your notifications.
 
- - `notifyme`: After this, you will get pings for reports all the time, even when you are not in the room.
+ - `notifyme <tag>`: After this, you will get pings for reports all the time, for reports with the tag specified, even when you are not in the room. If the tag is omitted, you will be notified of all reports.
 
- - `unnotifyme`: Undoes the command `notifyme`.
+ - `unnotifyme <tag>`: Undoes the command `notifyme` with the specified tag. If no tag is provided, it removes all your notifications.
 
  - `aminotified`: Checks if you are a notified user.
 
