@@ -71,6 +71,26 @@ For exactly getting how the modes work, visit the modes wiki page.
 
  - `notified users`: Prints all the notified users.
 
+#Filter Commands
+
+ - `filter modify threshold <new threshold>`: Changes the threshold a post needs to meet to be reported.
+
+ - `filter add keyword <keyword> <tps> <fps>`: Adds a keyword to the keyword filter with the number of true positives and false positives given.
+
+ - `filter add tag <tag> <tps> <fps>`: Adds a tag to the tag filter with the number of true positives and false positives given.
+
+ - `filter view tags`: Prints all the tags in the current tag filter.
+
+ - `filter view keywords`: Prints all the keywords in the current keyword filter.
+
+ - `filter modify keyword <keyword> <tps> <fps>`: Changes the true positives and false positives of a specific keyword in the filter.
+
+ - `filter info <filter type> <filter content>`: This prints info of the keyword/tag specified. The filter type will contain `keyword` or `tag`, while the filter content will contain the name of the tag or keyword.
+
+ - `filter view accuracy <filter type> <filter content>`: This prints the accuracy of the specified filter. 
+
+ - `filter view reports <filter type> <optional number to print> <optional confirmation>`:  This prints the reports caught by a specific filter. 
+
 #Help and Other commands
 
  - `stop`: Saves the bot's data and stops the bot.
