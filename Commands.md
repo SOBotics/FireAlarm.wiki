@@ -14,8 +14,6 @@ This page specifies the commands. At the end, the privileged commands are specif
 
  - `post info <post id>`: This checks if a post with the id was reported in the last 100 reports. If it was reported, it gives some information of that report.
 
- - `test post <post id>`: This is the same as `check post`, just that this doesn't report if the post even matches the filters.
-
 
 #Statistical Commands
 
@@ -29,9 +27,9 @@ This page specifies the commands. At the end, the privileged commands are specif
 
 #Privileges Handling Commands
 
- - `privilege user <user id>`: Adds a user to the privilege list.
+ - `privilege user <user id> <group>`: Adds a user to the privilege list.
 
- - `unprivilege user <user id>`: Removes a user from privilege list.
+ - `unprivilege user <user id> <group>`: Removes a user from privilege list.
 
  - `is privileged <user id>`: Checks if a user is privileged or not. If the user id is omitted, it automatically takes the writer of the message's user id in place.
 
@@ -57,13 +55,13 @@ For exactly getting how the modes work, visit the modes wiki page.
 
 #Notification Commands
 
- - `opt in <tag>`: Once opted-in, you will receive pings for reports whenever you are in the room and if the tag specified is in the report. If the tag is omitted, the bot will ping you for all reports.
+ - `opt in`: Once opted-in, you will receive pings for reports whenever you are in the room and if the tag specified is in the report. If the tag is omitted, the bot will ping you for all reports.
 
- - `opt out <tag>`: Undoes an opt-in with the specified tag. If no tag is provided, it removes all your notifications.
+ - `opt out`: Undoes an opt-in with the specified tag. If no tag is provided, it removes all your notifications.
 
- - `notifyme <tag>`: After this, you will get pings for reports all the time, for reports with the tag specified, even when you are not in the room. If the tag is omitted, you will be notified of all reports.
+ - `notifyme`: After this, you will get pings for reports all the time, for reports with the tag specified, even when you are not in the room. If the tag is omitted, you will be notified of all reports.
 
- - `unnotifyme <tag>`: Undoes the command `notifyme` with the specified tag. If no tag is provided, it removes all your notifications.
+ - `unnotifyme`: Undoes the command `notifyme` with the specified tag. If no tag is provided, it removes all your notifications.
 
  - `aminotified`: Checks if you are a notified user.
 
@@ -77,19 +75,11 @@ For exactly getting how the modes work, visit the modes wiki page.
 
  - `filter add keyword <keyword> <tps> <fps>`: Adds a keyword to the keyword filter with the number of true positives and false positives given.
 
- - `filter add tag <tag> <tps> <fps>`: Adds a tag to the tag filter with the number of true positives and false positives given.
-
- - `filter view tags`: Prints all the tags in the current tag filter.
-
  - `filter view keywords`: Prints all the keywords in the current keyword filter.
 
  - `filter modify keyword <keyword> <tps> <fps>`: Changes the true positives and false positives of a specific keyword in the filter.
 
  - `filter info <filter type> <filter content>`: This prints info of the keyword/tag specified. The filter type will contain `keyword` or `tag`, while the filter content will contain the name of the tag or keyword.
-
- - `filter view accuracy <filter type> <filter content>`: This prints the accuracy of the specified filter. 
-
- - `filter view reports <filter type> <optional number to print> <optional confirmation>`:  This prints the reports caught by a specific filter. 
 
 #Help and Other commands
 
@@ -104,8 +94,6 @@ For exactly getting how the modes work, visit the modes wiki page.
  - `alive`: Checks if the bot is alive. 
 
  - `commands`/`command`: Links to this page.
-
- - `change threshold <number>`: Changes the threshold to the specified number.
 
  - `api quota`: Prints the current api quota.
 
