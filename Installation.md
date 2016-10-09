@@ -41,5 +41,7 @@ To build, you need to have Xcode and libwebsockets installed.  You can install X
 
     brew install libwebsockets
 
+If the above command gives an error complaining that the `brew` command does not exist, try installing Homebrew from [brew.sh](https://brew.sh).
+
 Then, build using the provided Xcode project, or follow the Linux compile instructions to compile with Clang.
     
