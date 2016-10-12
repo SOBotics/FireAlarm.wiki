@@ -33,7 +33,14 @@ After you've installed all this, you can compile the bot. So simply run the [mak
 
 Note that you shouldn't have any more C files in the folder you've kept the chatbot, other than the files in the repo. If there are, you should take all the chatbot's files to another folder, or replace `*.c` with the names of the files.
 
-If it compiles successfully, run the executable (`firealarm`).
+If it compiles successfully, run the executable (`firealarm`) using `./firealarm`. You will be prompted to enter the email and password of the account you want to run the bot on.
+
+If you do not want to enter the email and password each and every time you run the executable, set two environment variables as the email and password:
+
+    export ChatBotEmail=<enter email here>
+    export ChatBotPass=<enter password here>
+
+The bot will then not ask you to enter the email and password. Do note that if you close and reopen the terminal, you have set the environment variables again.
 
 #OS X
 
