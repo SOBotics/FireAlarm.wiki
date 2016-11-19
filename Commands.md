@@ -1,2 +1,2 @@
-- [C version commands](//github.com/NobodyNada/FireAlarm/wiki/Commands (C version))
-- [Swift version commands](//github.com/NobodyNada/FireAlarm/wiki/Commands (Swift version))
+- [C version commands](//github.com/NobodyNada/FireAlarm/wiki/CommandsC)
+- [Swift version commands](//github.com/NobodyNada/FireAlarm/wiki/CommandsSwift)
