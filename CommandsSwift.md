@@ -22,9 +22,12 @@ Here are the commands available in the Swift version:
 
 - `check post` runs a post through the filter
 
-- `notify <tags>`, `opt in <tags>`, or `opt-in <tags>` will ping you you in all reports tagged `<tags>`.  If no tags are provided, you will be pinged by all reports.
+- `notify`, `opt in`, or `opt-in` will ping you for reports.  The notifications can be customized:
+
+    - `notify tags <tags>`, `opt in tags <tags>`, or `opt-in tags <tags>` will ping you you for reports tagged `<tags>`.## 
+
+    - `notify <reason>` will notify you of questions which were reported for `<reason>`.  The available reasons are `misleading links` (which are links like [https://github.com/NobodyNada/FireAlarm](//youtube.com/watch?v=dQw4w9WgXcQ) and `username` (which will notify you for blacklisted usernames).
 
 - `opt out <tags>` or `opt-out <tags>` will disable notifications for `<tags>`.  If no tags are provided, you will not be notified for any reports.
 
 - `notified`, `opted in` or several other variants will tell you if you have opted in and to which tags.
-
