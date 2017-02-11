@@ -24,7 +24,7 @@ Here are the commands available in the Swift version.  Room owners and moderator
 
 - `unprivilege <usernameOrProfileLink> <privilegeLevel>` removes `privilegeLevel` from the specified user.  Requires the `owner` privilege.
 
-- `privilege` returns your privileges.
+- `privileges` returns your privileges.
 
 #Reports
 
@@ -40,8 +40,8 @@ Here are the commands available in the Swift version.  Room owners and moderator
 
 - `notified`, `opted in` or several other variants will tell you if you have opted in and to which tags.
 
-- `blu`, `blacklist user`, or `blacklist username` will report all questions whose username matches the provided regular expression.  Requires the `blacklist` privilege.
+- `blu`, `blacklist user`, or `blacklist username` will report all questions whose username matches the provided regular expression.  Requires the `filter` privilege.
 
 - `blacklisted usernames` or `blacklisted users` returns the blacklisted usernames.
 
-- `unblacklist username`, `unblacklist user`, `unblu`, or `rmblu` removes an entry from the username blacklist.  Requires the `blacklist` privilege.
+- `unblacklist username`, `unblacklist user`, `unblu`, or `rmblu` removes an entry from the username blacklist.  Requires the `filter` privilege.
