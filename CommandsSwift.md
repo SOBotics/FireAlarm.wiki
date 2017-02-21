@@ -10,6 +10,8 @@ Here are the commands available in the Swift version.  Room owners and moderator
 
 - `running commands` lists the currently running commands.
 
+- `leave room` or `leave` leaves the room in which the command is ran. Requires the `owner` privilege.
+
 - `stop`, `halt`, `shutdown`, or `shut down` stops the bot.  Requires the `owner` privilege.
 
 - `reboot` or `restart` stops and then starts the bot. Requires the `owner` privilege.
