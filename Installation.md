@@ -1,6 +1,23 @@
 This bot is dependent on the OS you're running on, and uses Linux specific libraries. So if you're on any other OS than Linux or Mac, it's unlikely the bot will run.
 
-#Linux
+#Building the Swift version on macOS
+
+To build, you need to have Xcode, openssl, and libwebsockets installed.  You can install Xcode [from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) and openssl with [Homebrew](http://brew.sh), but you'll have to compile libwebsockets yourself since the version installed by Homebrew is ancient.
+
+In a terminal, run:
+
+    $ brew install openssl
+    $ git clone -b v2.1-stable https://github.com/warmcat/libwebsockets.git
+    $ cd libwebsockets
+    $ mkdir build
+    $ cd build
+    $ cmake .. -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl -DCMAKE_INCLUDE_DIRECTORIES_PROJECT_BEFORE=/usr/local/opt/openssl -DLWS_WITH_HTTP2=1
+    $ make
+    $ make install
+
+To build FireAlarm on OS X, use `build.sh`.  `project.sh` generates an Xcode project, and `clean.sh` cleans the project.
+
+#Building the C version on Linux
 
 To run this program, you need to either have [gcc](https://gcc.gnu.org/) or [clang](http://clang.llvm.org/) installed. If you have them installed you can skip to the next part. If you do not have them installed, here's what you have to do if you're on Ubuntu/Debian:
 
@@ -42,7 +59,7 @@ If you do not want to enter the email and password each and every time you run t
 
 The bot will then not ask you to enter the email and password. Do note that if you close and reopen the terminal, you have set the environment variables again.
 
-#OS X
+#Building the C version on OS X
 
 To build, you need to have Xcode and libwebsockets installed.  You can install Xcode [from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12), and you can install libwebsockets with Homebrew:
 
