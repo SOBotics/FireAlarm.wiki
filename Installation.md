@@ -1,5 +1,3 @@
-This bot is dependent on the OS you're running on, and uses Linux specific libraries. So if you're on any other OS than Linux or Mac, it's unlikely the bot will run.
-
 #Building the Swift version on macOS
 
 To build, you need to have Xcode, openssl, and libwebsockets installed.  You can install Xcode [from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) and openssl with [Homebrew](http://brew.sh), but you'll have to compile libwebsockets yourself since the version installed by Homebrew is ancient.
@@ -17,55 +15,41 @@ In a terminal, run:
 
 To build FireAlarm on OS X, use `build.sh`.  `project.sh` generates an Xcode project, and `clean.sh` cleans the project.
 
-#Building the C version on Linux
+#Running the bot on macOS
 
-To run this program, you need to either have [gcc](https://gcc.gnu.org/) or [clang](http://clang.llvm.org/) installed. If you have them installed you can skip to the next part. If you do not have them installed, here's what you have to do if you're on Ubuntu/Debian:
+Once you've built the bot, you've got to make a few more changes before you can run the bot. Now, open a command prompt or a terminal. FireAlarm looks for many of it's files in the `~/.firealarm` directory, which we have to create.
 
-    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-    sudo apt-get update
-    sudo apt-get install gcc-<version>
+First, let's go to the home directory
 
-Just run the above commands, and put the version you want to be installed in place of `<version>`.
+    cd ~/
 
-For installing gcc on OpenSuse, do:
+now let's create the directory and change our directory to it
 
-    sudo zypper install gcc
+    mkdir .firealarm
+    cd .firealarm
 
+Now, we need to copy some files. Some of them are optional while some are not.
 
-Now to the next step. This program uses libwebsockets, and libCURL, which is normally not installed in a linux computer. To install them, do:
+We need to copy three files, `filter.json`, `reports.json`, and `blacklisted_users.json`. All these three files are there in the repository on GH, so we'll copy them from the repository to the `.firealarm` directory:
 
-    apt-get install libcurl-dev
+    cp /path/to/repo/filter.json filter.json
+    cp /path/to/repo/reports.json reports.json
+    cp /path/to/repo/blacklisted_users.json blacklisted_users.json
 
-This will show you some versions of libCURL you can install. Choose one of them, and continue.
+Once these files are copied, we need to manually create a file called `location.txt` which is optional, but is highly recommended. Now open a file called `location.txt` using vi, nano or whatever text editor you want to use. Now we need to enter a suitable location in it. 
 
+As you're going to be running this on StackOverflow chat, you are expected to have a StackOverflow account. Now, enter your username first and then a descriptive name for the device you are going to run FireAlarm on. 
 
+    <username> <name of device>
 
-To install libwebsockets, do:
+Please remove any spaces in your username before entering your username in the file. It should be something like:
 
-    apt-get install libwebsockets-dev
+    AshishAhuja Mac
 
-After you've installed all this, you can compile the bot. So simply run the [makefile](https://github.com/NobodyNada/chatbot/blob/master/makefile) or do:
+do not forget the space in the middle. 
 
-    gcc chatbot/*.c -lcurl -lwebsockets -lpthread -lm -o firealarm
+Once this is done, you need to specify an environment variable to tell which rooms should FireAlarm join. If you're in the terminal, do this:
 
-Note that you shouldn't have any more C files in the folder you've kept the chatbot, other than the files in the repo. If there are, you should take all the chatbot's files to another folder, or replace `*.c` with the names of the files.
+    export DEVELOPMENT=<enter room id here>
 
-If it compiles successfully, run the executable (`firealarm`) using `./firealarm`. You will be prompted to enter the email and password of the account you want to run the bot on.
-
-If you do not want to enter the email and password each and every time you run the executable, set two environment variables as the email and password:
-
-    export ChatBotEmail=<enter email here>
-    export ChatBotPass=<enter password here>
-
-The bot will then not ask you to enter the email and password. Do note that if you close and reopen the terminal, you have set the environment variables again.
-
-#Building the C version on OS X
-
-To build, you need to have Xcode and libwebsockets installed.  You can install Xcode [from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12), and you can install libwebsockets with Homebrew:
-
-    brew install libwebsockets
-
-If the above command gives an error complaining that the `brew` command does not exist, try installing Homebrew from [brew.sh](http://brew.sh).
-
-Then, build using the provided Xcode project, or follow the Linux compile instructions to compile with Clang.
-    
+If you're in Xcode, edit the product's scheme and add an environment variable known as `DEVELOPMENT` with it's content as the room id you want it to join.
