@@ -1,6 +1,6 @@
 Here are the commands available in the Swift version.  Room owners and moderators implicitly have all privileges.
 
-#Utilities
+# Utilities
 
 - `help` links to this page.
 
@@ -28,7 +28,7 @@ Here are the commands available in the Swift version.  Room owners and moderator
 
 - `privileges` returns your privileges.
 
-#Reports
+# Reports
 
 - `check post` runs a post through the filter.
 
