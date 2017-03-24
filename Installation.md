@@ -53,3 +53,8 @@ Once this is done, you need to specify an environment variable to tell which roo
     export DEVELOPMENT=<enter room id here>
 
 If you're in Xcode, edit the product's scheme and add an environment variable known as `DEVELOPMENT` with it's content as the room id you want it to join.
+
+If you don't want to enter the password and email each and every time you run the bot, you can put them in two environment variables:
+
+    export ChatBotEmail="<enter email here>"
+    export ChatBotPass="<enter password here>"
