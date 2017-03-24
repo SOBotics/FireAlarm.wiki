@@ -4,6 +4,8 @@ Here are the commands available in the Swift version.  Room owners and moderator
 
 - `help` links to this page.
 
+- `location` prints the location of all the instances running.
+
 - `quota` returns the current API quota.
 
 - `say ...` repeats whatever you asked it to say.
@@ -47,3 +49,7 @@ Here are the commands available in the Swift version.  Room owners and moderator
 - `blacklisted usernames` or `blacklisted users` returns the blacklisted usernames.
 
 - `unblacklist username`, `unblacklist user`, `unblu`, or `rmblu` removes an entry from the username blacklist.  Requires the `filter` privilege.
+
+- `check threshold`, `threshold` or several other variations return the threshold for the room.
+
+- `set threshold`, `change threshold` or several other variations change the threshold to the specified threshold  in arguments. Requires the `filter` privilege.
